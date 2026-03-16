@@ -1,0 +1,107 @@
+/* ===== Page Container ===== */
+
+.register_container{
+    /* min-height: 100vh; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background: linear-gradient(135deg,#f3f4f6,#e5e7eb); */
+    padding: 20px;
+}
+
+
+/* ===== Login Card ===== */
+
+.register_page{
+    width: 100%;
+    max-width: 400px;
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+
+/* ===== Heading ===== */
+
+.register_page h2{
+    text-align: center;
+    margin-bottom: 25px;
+    color: #1f2937;
+}
+
+
+/* ===== Inputs ===== */
+
+.register_page input{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+}
+
+.register_page input:focus{
+    border-color: #f97316;
+}
+
+
+/* ===== Button ===== */
+
+.register_page button{
+    width: 100%;
+    padding: 12px;
+    background-color: #f97316;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.register_page button:hover{
+    background-color: #ea580c;
+}
+
+
+/* ===== Register Link ===== */
+
+#paragraph{
+    text-align: center;
+    margin-top: 15px;
+}
+
+#paragraph a{
+    color: #f97316;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+#paragraph a:hover{
+    text-decoration: underline;
+}
+
+
+/* ===== Tablet ===== */
+
+@media (max-width:900px){
+
+    .register_page{
+        padding: 35px;
+    }
+
+}
+
+
+/* ===== Mobile ===== */
+
+@media (max-width:600px){
+
+    .register_page{
+        max-width: 90%;
+        padding: 30px;
+    }
+
+}

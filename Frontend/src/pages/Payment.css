@@ -1,0 +1,148 @@
+/* Page Layout */
+
+.payment_page{
+max-width:900px;
+margin:auto;
+padding:40px 20px;
+font-family:Arial, Helvetica, sans-serif;
+text-align:center;
+}
+
+/* Title */
+
+.payment_page h2{
+margin-bottom:30px;
+font-size:28px;
+}
+
+/* Payment Buttons */
+
+.payment_methods{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-bottom:30px;
+}
+
+.payment_methods button{
+padding:12px 25px;
+border:none;
+background:#ff6b00;
+color:white;
+font-size:16px;
+border-radius:8px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.payment_methods button:hover{
+background:#e65c00;
+}
+
+/* UPI BOX */
+
+.upi_box{
+background:#fff;
+padding:25px;
+border-radius:10px;
+box-shadow:0 3px 12px rgba(0,0,0,0.1);
+max-width:350px;
+margin:auto;
+}
+
+.upi_box img{
+margin:20px 0;
+width:200px;
+}
+
+.upi_box button{
+padding:12px 25px;
+background:#28a745;
+border:none;
+color:white;
+border-radius:6px;
+cursor:pointer;
+font-weight:bold;
+}
+
+.upi_box button:hover{
+background:#218838;
+}
+
+/* CARD BOX */
+
+.card_box{
+background:#fff;
+padding:25px;
+border-radius:10px;
+box-shadow:0 3px 12px rgba(0,0,0,0.1);
+max-width:400px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:12px;
+}
+
+.card_box input{
+padding:12px;
+border:1px solid #ccc;
+border-radius:6px;
+font-size:14px;
+}
+
+.card_box button{
+padding:12px;
+background:#007bff;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+font-weight:bold;
+}
+
+.card_box button:hover{
+background:#0069d9;
+}
+
+/* ---------------- */
+/* RESPONSIVE */
+/* ---------------- */
+
+/* Tablet */
+
+@media (max-width:768px){
+
+.payment_methods{
+gap:15px;
+}
+
+.payment_methods button{
+width:160px;
+}
+
+}
+
+/* Mobile */
+
+@media (max-width:480px){
+
+.payment_page{
+padding:30px 15px;
+}
+
+.payment_methods{
+flex-direction:column;
+align-items:center;
+}
+
+.payment_methods button{
+width:100%;
+max-width:250px;
+}
+
+.upi_box img{
+width:180px;
+}
+
+}

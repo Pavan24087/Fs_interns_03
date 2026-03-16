@@ -1,0 +1,107 @@
+/* ===== Navbar Container ===== */
+
+.Navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #1f2937;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo */
+
+#nav_item1 h2{
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Navigation links container */
+
+#nav_item2{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+/* Links */
+
+#nav_item2 a{
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+#nav_item2 a:hover{
+    color: #f97316;
+}
+
+/* Logout Button */
+
+#nav_item2 button{
+    padding: 6px 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: #f97316;
+    color: white;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+#nav_item2 button:hover{
+    background-color: #ea580c;
+}
+
+
+/* ===== Tablet Screens ===== */
+
+@media (max-width: 900px){
+
+    .Navbar{
+        padding: 12px 25px;
+    }
+
+    #nav_item2{
+        gap: 18px;
+    }
+
+    #nav_item2 a{
+        font-size: 15px;
+    }
+
+}
+
+
+/* ===== Mobile Screens ===== */
+
+@media (max-width: 600px){
+
+    .Navbar{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    #nav_item2{
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        gap: 10px;
+    }
+
+    #nav_item2 a{
+        font-size: 16px;
+        width: 100%;
+    }
+
+    #nav_item2 button{
+        width: 100%;
+        padding: 8px;
+    }
+
+}

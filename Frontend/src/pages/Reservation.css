@@ -1,0 +1,100 @@
+/* ===== Page Container ===== */
+
+.reservation_container{
+    /* min-height:100vh; */
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    /* background:linear-gradient(135deg,#f3f4f6,#e5e7eb); */
+    padding:20px;
+}
+
+
+/* ===== Reservation Card ===== */
+
+.reservation_page{
+    width:100%;
+    max-width:420px;
+    background:white;
+    padding:40px;
+    border-radius:10px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+
+/* ===== Heading ===== */
+
+.reservation_page h2{
+    text-align:center;
+    margin-bottom:25px;
+    color:#1f2937;
+}
+
+
+/* ===== Inputs ===== */
+
+.reservation_page input{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #d1d5db;
+    border-radius:6px;
+    font-size:14px;
+    outline:none;
+}
+
+.reservation_page input:focus{
+    border-color:#f97316;
+}
+
+
+/* ===== Button ===== */
+
+.reservation_page button{
+    width:105%;
+    padding:12px;
+    background:#f97316;
+    border:none;
+    border-radius:6px;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.reservation_page button:hover{
+    background:#ea580c;
+}
+
+
+/* ===== Tablet Screens ===== */
+
+@media (max-width:900px){
+
+    .reservation_page{
+        padding:35px;
+    }
+
+}
+
+
+/* ===== Mobile Screens ===== */
+
+@media (max-width:600px){
+
+    .reservation_page{
+        max-width:95%;
+        padding:30px;
+    }
+
+    .reservation_page input{
+        padding:10px;
+        font-size:14px;
+    }
+
+    .reservation_page button{
+        padding:10px;
+        font-size:15px;
+    }
+
+}

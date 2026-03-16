@@ -1,0 +1,164 @@
+/* Main container */
+
+.admin_container{
+padding:40px;
+max-width:1200px;
+margin:auto;
+font-family:Arial, Helvetica, sans-serif;
+
+}
+
+/* Title */
+
+.admin_title{
+text-align:center;
+margin-bottom:30px;
+color:#333;
+}
+
+/* Add product form */
+
+.add_product{
+background:#f9f9f9;
+padding:20px;
+border-radius:8px;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+/* margin-bottom:40px; */
+margin:40px auto; 
+display:flex;
+flex-direction:column;
+gap:12px;
+max-width:400px;
+}
+
+.add_product input{
+padding:10px;
+border:1px solid #ccc;
+border-radius:6px;
+font-size:14px;
+}
+
+.add_product button{
+padding:10px;
+background:#ff6b00;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+font-weight:bold;
+}
+
+.add_product button:hover{
+background:#e85f00;
+}
+
+/* Product section */
+
+.product_title{
+margin-bottom:20px;
+}
+
+/* Grid layout */
+
+.product_grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+/* Product card */
+
+.product_card{
+background:white;
+border-radius:10px;
+padding:15px;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+text-align:center;
+transition:0.3s;
+}
+
+.product_card:hover{
+transform:translateY(-5px);
+}
+
+/* Image */
+
+.product_card img{
+width:100%;
+height:150px;
+object-fit:cover;
+border-radius:8px;
+margin-bottom:10px;
+}
+
+/* Product name */
+
+.product_card h3{
+font-size:18px;
+margin-bottom:5px;
+}
+
+/* Price */
+
+.product_card p{
+font-weight:bold;
+color:#444;
+}
+
+/* Delete button */
+
+.product_card button{
+margin-top:10px;
+padding:8px 15px;
+background:red;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+.product_card button:hover{
+background:#cc0000;
+}
+
+/* ------------------- */
+/* Responsive Design */
+/* ------------------- */
+
+/* Mobile */
+
+@media (max-width:600px){
+
+.admin_container{
+padding:20px;
+}
+
+.add_product{
+max-width:100%;
+}
+
+.product_card img{
+height:130px;
+}
+
+}
+
+/* Tablet */
+
+@media (max-width:900px){
+
+.product_grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+/* Large Screens */
+
+@media (min-width:1200px){
+
+.product_grid{
+grid-template-columns:repeat(4,1fr);
+}
+
+}
