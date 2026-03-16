@@ -44,7 +44,10 @@ function AdminDashboard(){
   await API.delete(`/api/menu/${id}`);
 
   fetchMenu();
-
+    setName("");
+  setPrice("");
+  setDescription("");
+  setImage(null);
  };
 
  return(
