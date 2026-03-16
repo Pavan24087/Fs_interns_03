@@ -95,7 +95,7 @@ function AdminDashboard(){
     <div key={item._id} className="product_card">
 
      <img
-      src={`http://localhost:5000/images/${item.image}`}
+      src={`https://fs-interns-03.onrender.com/images/${item.image}`}
       width={120}
      />
 

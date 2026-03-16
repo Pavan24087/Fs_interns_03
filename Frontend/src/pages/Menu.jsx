@@ -35,7 +35,7 @@ function Menu() {
         <div key={item._id} className="menu_card">
           
           <img 
-          src={`http://localhost:5000/images/${item.image}`} 
+          src={`https://fs-interns-03.onrender.com/images/${item.image}`} 
           alt={item.name} 
            width={200}
           />

@@ -56,7 +56,7 @@ const checkout = async () => {
 
    <div className="cart_left">
    <img 
-       src={`http://localhost:5000/images/${item.menuId.image}`} 
+       src={`https://fs-interns-03.onrender.com/images/${item.menuId.image}`} 
        width={120}
      />
 
